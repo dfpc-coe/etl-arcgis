@@ -25,7 +25,7 @@
     },
     "dependencies": {
         "@sinclair/typebox": "^0.34.52",
-        "@tak-ps/etl": "^11.3.1",
+        "@tak-ps/etl": "^11.5.1",
         "@tak-ps/node-safeurl": "^1.11.0",
         "@terraformer/arcgis": "^2.2.2",
         "@types/arcgis-rest-api": "^10.4.8",
