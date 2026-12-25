@@ -12,6 +12,10 @@
 
 ### Pending Release
 
+### v7.37.0
+
+- :rocket: Version Bump
+
 ### v7.36.0
 
 - :arrow_up: Update Core Dependencies
