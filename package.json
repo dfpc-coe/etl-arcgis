@@ -26,9 +26,10 @@
     "dependencies": {
         "@sinclair/typebox": "^0.34.52",
         "@tak-ps/etl": "^11.3.1",
+        "@tak-ps/node-safeurl": "^1.11.0",
         "@terraformer/arcgis": "^2.2.2",
         "@types/arcgis-rest-api": "^10.4.8",
-        "esri-dump": "^6.6.0",
+        "esri-dump": "^6.8.0",
         "proj4": "^2.23.0"
     }
 }

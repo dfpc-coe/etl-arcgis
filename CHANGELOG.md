@@ -10,11 +10,13 @@
 
 ## Version History
 
+### Pending Release
+
 ### v7.36.0
 
 - :arrow_up: Update Core Dependencies
-
-### Pending Release
+- :rocket: Make every ArcGIS request through `@tak-ps/node-safeurl`, which checks each redirect and the address a connection is opened to
+- :arrow_up: Update `esri-dump` to v6.8.0
 
 ### v7.35.1 - 2026-11-17
 

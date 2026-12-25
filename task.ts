@@ -11,6 +11,7 @@ import EsriDump, {
     EsriDumpConfigInput,
     EsriDumpConfigApproach
 } from 'esri-dump';
+import { fetch, isSafeUrl } from '@tak-ps/node-safeurl';
 
 const IncomingInput = Type.Object({
     ARCGIS_URL: Type.String(),
@@ -383,7 +384,14 @@ export default class Task extends ETL {
             if (ephem.ARCGIS_REFERER) config.headers = { ...config.headers, Referer: ephem.ARCGIS_REFERER };
         }
 
-        return new EsriDump(env.ARCGIS_URL, config);
+        const { safe, reason } = await isSafeUrl(env.ARCGIS_URL);
+        if (!safe) throw new Error(`Blocked URL: ${reason ?? 'unsafe'}`);
+
+        return new EsriDump(env.ARCGIS_URL, {
+            ...config,
+            // oxlint-disable-next-line typescript/no-unsafe-type-assertion
+            fetch: fetch as unknown as typeof globalThis.fetch,
+        });
     }
 
     async control(): Promise<void> {
